@@ -1,0 +1,5 @@
+Project: HealthCare Management and Disease Prediction System
+Course: Data Structures (CF216) - Innovation University
+
+GitHub Repository (Public):
+https://github.com/ebrahimhefny20-byte/disease-prediction-system
